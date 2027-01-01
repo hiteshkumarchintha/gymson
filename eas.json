@@ -1,0 +1,9 @@
+{
+  "cli": { "appVersionSource": "local" },
+  "build": {
+    "base": { "node": "24.22.3" },
+    "development": { "extends": "base", "developmentClient": true, "distribution": "internal" },
+    "preview": { "extends": "base", "distribution": "internal", "android": { "buildType": "apk" } },
+    "production": { "extends": "base" }
+  }
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Settings — Neo-Brutalist Dark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-[#141310] text-[#F4EFE6] flex flex-col pb-[88px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-[#141310] border-b-2 border-black px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Local Profile</span>
+        <h1 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Profile &amp; Settings</h1>
+      </div>
+
+      <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm px-gutter-sm py-gutter-xs bg-[#24211B] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm text-[#F4EFE6]">
+        Offline-first
+      </span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- 1. Personal Profile & Nutrition/Hydration Targets -->
+      <section aria-label="Personal profile and targets" class="bg-[#FFE264] text-[#15130E] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#15130E]">Personal profile</h2>
+          </div>
+          <button type="button" class="min-h-[36px] px-gutter-sm bg-[#24211B] border-2 border-black shadow-[2px_2px_0px_#000000] rounded-sm font-label font-bold text-label-sm text-[#F4EFE6]">
+            Edit
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="p-gutter-sm bg-[#24211B] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Metrics</span>
+            <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">28y · Male · 175 cm</span>
+          </div>
+          <div class="p-gutter-sm bg-[#24211B] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Weight goal</span>
+            <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">75.8 → 72.0 kg</span>
+          </div>
+          <div class="p-gutter-sm bg-[#24211B] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Daily target</span>
+            <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">2,200 kcal · 140g P</span>
+          </div>
+          <div class="p-gutter-sm bg-[#C0E8FF] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm">Hydration target</span>
+            <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm tabular-nums">2,500 ml / day</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Theme Card -->
+      <section aria-label="Theme mode" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[20px] text-[#9EEB25]" aria-hidden="true">contrast</span>
+          <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Theme</h2>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="min-h-[44px] bg-[#181611] text-[#F4EFE6] border-2 border-black shadow-[3px_3px_0px_#000000] rounded font-label font-bold text-label-sm">Light mode</button>
+          <button type="button" class="min-h-[44px] bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded font-label font-bold text-label-sm">Dark mode</button>
+        </div>
+      </section>
+
+      <!-- 3. Reminders Card -->
+      <section aria-label="Reminders" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-xs pb-gutter-xs">
+          <span class="material-symbols-outlined text-[20px] text-[#FFE264]" aria-hidden="true">notifications</span>
+          <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Reminders</h2>
+        </div>
+        <label class="flex items-center justify-between py-gutter-xs border-b-2 border-black">
+          <span data-design-text-token="body-md" class="font-body font-medium text-body-md text-[#F4EFE6]">Meal &amp; missed log alerts</span>
+          <input type="checkbox" checked class="w-5 h-5 accent-[#9EEB25] bg-[#181611] border-2 border-black rounded-sm">
+        </label>
+        <label class="flex items-center justify-between py-gutter-xs border-b-2 border-black">
+          <span data-design-text-token="body-md" class="font-body font-medium text-body-md text-[#F4EFE6]">Hydration alerts</span>
+          <input type="checkbox" checked class="w-5 h-5 accent-[#9EEB25] bg-[#181611] border-2 border-black rounded-sm">
+        </label>
+        <label class="flex items-center justify-between py-gutter-xs">
+          <span data-design-text-token="body-md" class="font-body font-medium text-body-md text-[#F4EFE6]">Weekly weight check-in</span>
+          <input type="checkbox" checked class="w-5 h-5 accent-[#9EEB25] bg-[#181611] border-2 border-black rounded-sm">
+        </label>
+      </section>
+
+      <!-- 4. Backup Card -->
+      <section aria-label="Backup and restore" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-[#C0E8FF]" aria-hidden="true">save</span>
+            <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Backup &amp; restore</h2>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#C1CAAF]">v2026.12</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button type="button" class="min-h-[44px] bg-[#181611] text-[#F4EFE6] border-2 border-black shadow-[3px_3px_0px_#000000] rounded font-label font-bold text-label-sm">Save backup</button>
+          <button type="button" class="min-h-[44px] bg-[#FE6A34] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded font-label font-bold text-label-sm">Restore</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Android Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-[390px] mx-auto bg-[#1D1B16] border-t-2 border-black px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="#daily" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Daily</span>
+      </a>
+      <a href="#weekly" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Weekly</span>
+      </a>
+      <a href="#weight" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">monitor_weight</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Weight</span>
+      </a>
+      <a href="#library" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Library</span>
+      </a>
+      <a href="#profile" aria-current="page" class="min-h-[52px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex flex-col items-center justify-center gap-gutter-xs font-bold">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+
+</body></html>

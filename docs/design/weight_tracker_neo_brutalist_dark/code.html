@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weight Tracker — Neo-Brutalist Dark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-[#141310] text-[#F4EFE6] flex flex-col pb-[88px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="sticky top-0 z-20 bg-[#141310] border-b-2 border-black px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex flex-col">
+        <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Body Weight</span>
+        <h1 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Weight Tracker</h1>
+      </div>
+      <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm px-gutter-sm py-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm tabular-nums">
+        -0.4 kg this wk
+      </span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- 1. Hero: Current Weight & Goal Progress -->
+      <section aria-label="Current weight and goal" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Weekly average</span>
+            <p id="current-weight-readout" data-design-text-token="display-lg-mobile" class="font-display font-bold text-display-lg-mobile text-[#F4EFE6] tabular-nums">
+              75.8 kg
+            </p>
+          </div>
+          <div class="flex flex-col items-end gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">Goal 72.0 kg</span>
+            <span id="goal-remaining-text" data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF] tabular-nums">3.8 kg left</span>
+          </div>
+        </div>
+
+        <!-- Goal Progress Bar (77.6 start -> 72.0 goal) -->
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="w-full h-3.5 bg-[#141310] border-2 border-black rounded-full overflow-hidden">
+            <div id="goal-progress-bar" class="h-full bg-[#9EEB25] border-r-2 border-black transition-all" style="width: 32%;"></div>
+          </div>
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-[#C1CAAF] tabular-nums">Start 77.6</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-[#C1CAAF] tabular-nums">Goal 72.0</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. One-Tap Quick Log Stepper -->
+      <section aria-label="Quick weigh-in" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Today&#39;s weigh-in</h2>
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Morning fasted</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="step-down-btn" type="button" aria-label="Decrease weight by 0.1 kg" class="min-w-[44px] min-h-[44px] bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-center font-mono font-bold text-mono-md text-[#F4EFE6]">
+            -0.1
+          </button>
+          <div class="flex-1 min-h-[44px] bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] flex items-center justify-center">
+            <span id="stepper-value" data-design-text-token="headline-md" class="font-headline font-bold text-headline-md text-[#F4EFE6] tabular-nums">75.8 kg</span>
+          </div>
+          <button id="step-up-btn" type="button" aria-label="Increase weight by 0.1 kg" class="min-w-[44px] min-h-[44px] bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-center font-mono font-bold text-mono-md text-[#F4EFE6]">
+            +0.1
+          </button>
+        </div>
+
+        <button id="save-weighin-btn" type="button" class="w-full min-h-[44px] px-gutter-md bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[4px_4px_0px_#000000] font-label font-bold text-label-lg flex items-center justify-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+          <span id="save-weighin-label">Log 75.8 kg</span>
+        </button>
+      </section>
+
+      <!-- 3. Interactive 6-Week Trend Graph -->
+      <section aria-label="6-week weight trend" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">6-week trend</h2>
+          <span id="trend-pill" data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm px-gutter-sm py-gutter-xs bg-[#C0E8FF] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] rounded-sm tabular-nums">
+            W6 · 75.8 kg
+          </span>
+        </div>
+
+        <div class="w-full bg-[#181611] border-2 border-black rounded-sm p-gutter-sm flex flex-col gap-gutter-xs">
+          <svg viewBox="0 0 320 96" class="w-full h-24 overflow-visible" role="img" aria-label="6-week weight trend from 77.6 kg down to 75.8 kg">
+            <line x1="0" y1="82" x2="320" y2="82" stroke="#4A463C" stroke-width="1.5" stroke-dasharray="4 4"></line>
+            <polyline fill="none" stroke="#9EEB25" stroke-width="3" points="20,18 76,28 132,42 188,50 244,62 300,72"></polyline>
+            <g class="trend-node cursor-pointer" data-idx="0" data-week="W1 · 77.6 kg" role="button" tabindex="0" aria-label="Week 1: 77.6 kg">
+              <circle cx="20" cy="18" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="20" cy="18" r="9" fill="none" stroke="#9EEB25" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.45"></circle>
+              <circle class="node-dot" cx="20" cy="18" r="5" fill="#9EEB25" stroke="#000000" stroke-width="2"></circle>
+            </g>
+            <g class="trend-node cursor-pointer" data-idx="1" data-week="W2 · 77.2 kg" role="button" tabindex="0" aria-label="Week 2: 77.2 kg">
+              <circle cx="76" cy="28" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="76" cy="28" r="9" fill="none" stroke="#9EEB25" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.45"></circle>
+              <circle class="node-dot" cx="76" cy="28" r="5" fill="#9EEB25" stroke="#000000" stroke-width="2"></circle>
+            </g>
+            <g class="trend-node cursor-pointer" data-idx="2" data-week="W3 · 76.9 kg" role="button" tabindex="0" aria-label="Week 3: 76.9 kg">
+              <circle cx="132" cy="42" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="132" cy="42" r="9" fill="none" stroke="#9EEB25" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.45"></circle>
+              <circle class="node-dot" cx="132" cy="42" r="5" fill="#9EEB25" stroke="#000000" stroke-width="2"></circle>
+            </g>
+            <g class="trend-node cursor-pointer" data-idx="3" data-week="W4 · 76.7 kg" role="button" tabindex="0" aria-label="Week 4: 76.7 kg">
+              <circle cx="188" cy="50" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="188" cy="50" r="9" fill="none" stroke="#9EEB25" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.45"></circle>
+              <circle class="node-dot" cx="188" cy="50" r="5" fill="#9EEB25" stroke="#000000" stroke-width="2"></circle>
+            </g>
+            <g class="trend-node cursor-pointer" data-idx="4" data-week="W5 · 76.2 kg" role="button" tabindex="0" aria-label="Week 5: 76.2 kg">
+              <circle cx="244" cy="62" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="244" cy="62" r="9" fill="none" stroke="#9EEB25" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.45"></circle>
+              <circle class="node-dot" cx="244" cy="62" r="5" fill="#9EEB25" stroke="#000000" stroke-width="2"></circle>
+            </g>
+            <g class="trend-node cursor-pointer" data-idx="5" data-week="W6 · 75.8 kg" role="button" tabindex="0" aria-label="Week 6: 75.8 kg">
+              <circle cx="300" cy="72" r="14" fill="transparent"></circle>
+              <circle class="node-ring" cx="300" cy="72" r="10" fill="#FE6A34" fill-opacity="0.25" stroke="#FE6A34" stroke-width="1.5" opacity="1"></circle>
+              <circle class="node-dot" cx="300" cy="72" r="6" fill="#FE6A34" stroke="#000000" stroke-width="2"></circle>
+            </g>
+          </svg>
+
+          <div class="grid grid-cols-6 gap-gutter-xs pt-gutter-xs">
+            <button type="button" data-idx="0" data-week="W1 · 77.6 kg" class="trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]">W1</button>
+            <button type="button" data-idx="1" data-week="W2 · 77.2 kg" class="trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]">W2</button>
+            <button type="button" data-idx="2" data-week="W3 · 76.9 kg" class="trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]">W3</button>
+            <button type="button" data-idx="3" data-week="W4 · 76.7 kg" class="trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]">W4</button>
+            <button type="button" data-idx="4" data-week="W5 · 76.2 kg" class="trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]">W5</button>
+            <button type="button" data-idx="5" data-week="W6 · 75.8 kg" class="trend-pill-btn min-h-[32px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-sm font-mono font-bold text-mono-sm tabular-nums shadow-[3px_3px_0px_#000000]">W6</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Explicit User-Approval Card -->
+      <section aria-label="Suggested calorie target review" class="bg-[#FFE264] text-[#15130E] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">tune</span>
+            <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md">Calorie check-in</h2>
+          </div>
+          <span id="approval-status" data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm">Optional</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body font-medium text-body-md text-pretty">
+          Steady -0.45 kg/wk pace. Keep 2,200 kcal or approve a +50 kcal bump.
+        </p>
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="keep-cal-btn" type="button" class="min-h-[44px] px-gutter-sm bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm">
+            Keep 2,200
+          </button>
+          <button id="approve-cal-btn" type="button" class="min-h-[44px] px-gutter-sm bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm">
+            Approve 2,250
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. Recent Weigh-ins -->
+      <section aria-label="Recent weigh-ins" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+        <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Recent entries</h2>
+        <div class="flex items-center justify-between py-gutter-xs border-b-2 border-black">
+          <span data-design-text-token="label-lg" class="font-label font-semibold text-label-lg text-[#F4EFE6]">Fri · Jan 1</span>
+          <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">75.8 kg</span>
+        </div>
+        <div class="flex items-center justify-between py-gutter-xs border-b-2 border-black">
+          <span data-design-text-token="label-lg" class="font-label font-semibold text-label-lg text-[#F4EFE6]">Fri · Dec 25</span>
+          <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">76.2 kg</span>
+        </div>
+        <div class="flex items-center justify-between py-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label font-semibold text-label-lg text-[#F4EFE6]">Fri · Dec 18</span>
+          <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">76.7 kg</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Android Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-[390px] mx-auto bg-[#1D1B16] border-t-2 border-black px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="#daily" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Daily</span>
+      </a>
+      <a href="#weekly" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Weekly</span>
+      </a>
+      <a href="#weight" aria-current="page" class="min-h-[52px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex flex-col items-center justify-center gap-gutter-xs font-bold">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monitor_weight</span>
+        <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm">Weight</span>
+      </a>
+      <a href="#library" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Library</span>
+      </a>
+      <a href="#profile" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      let weight = 75.8;
+      const stepVal = document.getElementById('stepper-value');
+      const saveLbl = document.getElementById('save-weighin-label');
+      const currentReadout = document.getElementById('current-weight-readout');
+      const goalLeft = document.getElementById('goal-remaining-text');
+      const progressBar = document.getElementById('goal-progress-bar');
+
+      function updateStepper() {
+        stepVal.textContent = weight.toFixed(1) + ' kg';
+        saveLbl.textContent = 'Log ' + weight.toFixed(1) + ' kg';
+      }
+
+      document.getElementById('step-down-btn').addEventListener('click', () => {
+        weight = Math.max(30, +(weight - 0.1).toFixed(1));
+        updateStepper();
+      });
+      document.getElementById('step-up-btn').addEventListener('click', () => {
+        weight = Math.min(250, +(weight + 0.1).toFixed(1));
+        updateStepper();
+      });
+      document.getElementById('save-weighin-btn').addEventListener('click', () => {
+        currentReadout.textContent = weight.toFixed(1) + ' kg';
+        const left = Math.max(0, +(weight - 72.0).toFixed(1));
+        goalLeft.textContent = left.toFixed(1) + ' kg left';
+        const pct = Math.min(100, Math.max(5, Math.round(((77.6 - weight) / (77.6 - 72.0)) * 100)));
+        progressBar.style.width = pct + '%';
+        saveLbl.textContent = 'Saved ' + weight.toFixed(1) + ' kg';
+      });
+
+      const trendPill = document.getElementById('trend-pill');
+      const trendNodes = document.querySelectorAll('.trend-node');
+      const trendBtns = document.querySelectorAll('.trend-pill-btn');
+
+      function selectWeek(idx, label) {
+        trendPill.textContent = label;
+        trendNodes.forEach((node, i) => {
+          const dot = node.querySelector('.node-dot');
+          const ring = node.querySelector('.node-ring');
+          if (i === idx) {
+            dot.setAttribute('r', '6');
+            dot.setAttribute('fill', '#FE6A34');
+            ring.setAttribute('r', '10');
+            ring.setAttribute('fill', '#FE6A34');
+            ring.setAttribute('fill-opacity', '0.25');
+            ring.setAttribute('stroke', '#FE6A34');
+            ring.removeAttribute('stroke-dasharray');
+            ring.setAttribute('opacity', '1');
+          } else {
+            dot.setAttribute('r', '5');
+            dot.setAttribute('fill', '#9EEB25');
+            ring.setAttribute('r', '9');
+            ring.setAttribute('fill', 'none');
+            ring.setAttribute('stroke', '#9EEB25');
+            ring.setAttribute('stroke-dasharray', '2 2');
+            ring.setAttribute('opacity', '0.35');
+          }
+        });
+        trendBtns.forEach((btn, i) => {
+          if (i === idx) {
+            btn.className = 'trend-pill-btn min-h-[32px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-sm font-mono font-bold text-mono-sm tabular-nums shadow-[3px_3px_0px_#000000]';
+          } else {
+            btn.className = 'trend-pill-btn min-h-[32px] bg-[#24211B] border-2 border-black rounded-sm font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums shadow-[2px_2px_0px_#000000]';
+          }
+        });
+      }
+
+      trendNodes.forEach(node => {
+        node.addEventListener('click', () => selectWeek(Number(node.dataset.idx), node.dataset.week));
+        node.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectWeek(Number(node.dataset.idx), node.dataset.week);
+          }
+        });
+      });
+      trendBtns.forEach(btn => {
+        btn.addEventListener('click', () => selectWeek(Number(btn.dataset.idx), btn.dataset.week));
+      });
+
+      const approvalStatus = document.getElementById('approval-status');
+      document.getElementById('keep-cal-btn').addEventListener('click', () => {
+        approvalStatus.textContent = 'Kept 2,200 kcal';
+      });
+      document.getElementById('approve-cal-btn').addEventListener('click', () => {
+        approvalStatus.textContent = 'Updated to 2,250';
+      });
+    })();
+  </script>
+
+
+</body></html>

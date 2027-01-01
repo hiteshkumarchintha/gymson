@@ -1,0 +1,388 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Nutrition — Neo-Brutalist Dark — Neo-Brutalist Nutrition Tracker</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto pb-24 bg-[#141310] text-[#F4EFE6] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Simple Date Header -->
+    <header class="sticky top-0 z-20 bg-[#141310] border-b-2 border-black px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="Previous day" class="w-[40px] h-[40px] bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+        </button>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Daily Nutrition</span>
+          <h1 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6] tabular-nums">Today · Jan 1</h1>
+        </div>
+        <button type="button" aria-label="Next day" class="w-[40px] h-[40px] bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+      <button type="button" aria-label="Night mode active" class="w-[40px] h-[40px] bg-[#FFE264] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dark_mode</span>
+      </button>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- 1. Unified Calories + Macros Card -->
+      <section aria-label="Daily nutrition summary">
+        <article class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+          <div class="flex items-end justify-between gap-gutter-sm">
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Remaining today</span>
+              <p data-design-text-token="display-lg-mobile" class="font-display font-bold text-display-lg-mobile text-[#F4EFE6] tabular-nums">780 kcal</p>
+            </div>
+            <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums">1,420 / 2,200</span>
+          </div>
+
+          <div class="w-full h-3.5 bg-[#141310] border-2 border-black rounded-sm overflow-hidden">
+            <div class="h-full w-[65%] bg-[#9EEB25] border-r-2 border-black"></div>
+          </div>
+
+          <!-- Inline 3-Macro Bars -->
+          <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs border-t-2 border-black">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Protein</span>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">92/140g</span>
+              <div class="w-full h-2.5 bg-[#141310] border-2 border-black rounded-sm overflow-hidden">
+                <div class="h-full w-[66%] bg-[#FE6A34]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Carbs</span>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">164/230g</span>
+              <div class="w-full h-2.5 bg-[#141310] border-2 border-black rounded-sm overflow-hidden">
+                <div class="h-full w-[71%] bg-[#FFE264]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Fat</span>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">42/65g</span>
+              <div class="w-full h-2.5 bg-[#141310] border-2 border-black rounded-sm overflow-hidden">
+                <div class="h-full w-[65%] bg-[#DACFFF]"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 2. One-Line Hydration Strip -->
+      <section aria-label="Hydration" class="bg-[#C0E8FF] text-[#15130E] border-2 border-black rounded-md px-gutter-md py-gutter-sm shadow-[5px_5px_0px_#000000] flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">water_drop</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm">Water</span>
+            <span id="ce-water-val" data-design-text-token="mono-md" class="font-mono font-bold text-mono-md tabular-nums">1,750 / 2,500 ml</span>
+          </div>
+        </div>
+        <button type="button" onclick="addCeWater(250)" class="min-h-[40px] px-gutter-md bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded font-mono font-bold text-mono-sm shadow-[3px_3px_0px_#000000] active:translate-x-[1px] active:translate-y-[1px] active:shadow-none">
+          +250 ml
+        </button>
+      </section>
+
+      <!-- 3. Clean Collapsible Meal Rows -->
+      <section aria-label="Today&#39;s meals" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline font-bold text-headline-md text-[#F4EFE6]">Meals</h2>
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Tap to expand</span>
+        </div>
+
+        <!-- Breakfast -->
+        <article class="bg-[#24211B] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000]">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="toggleMeal(&#39;ce-bfast&#39;)" class="flex-1 min-w-0 flex items-center justify-between text-left gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-[#9EEB25] shrink-0" aria-hidden="true">wb_sunny</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Breakfast</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-[#C1CAAF] truncate">3 items · Idli, Sambar, Chutney</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums shrink-0">412 kcal</span>
+            </button>
+            <button type="button" aria-label="Add to Breakfast" class="min-w-[40px] min-h-[40px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+          <div id="ce-bfast" hidden class="px-gutter-md pb-gutter-md pt-gutter-xs border-t-2 border-black flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-body text-body-md"><span>Steamed Idli · 180 g</span><span class="font-mono text-mono-sm tabular-nums">234 kcal</span></div>
+            <div class="flex justify-between font-body text-body-md"><span>Toor Dal Sambar · 150 g</span><span class="font-mono text-mono-sm tabular-nums">118 kcal</span></div>
+            <div class="flex justify-between font-body text-body-md"><span>Coconut Chutney · 30 g</span><span class="font-mono text-mono-sm tabular-nums">60 kcal</span></div>
+          </div>
+        </article>
+
+        <!-- Lunch -->
+        <article class="bg-[#24211B] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000]">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="toggleMeal(&#39;ce-lunch&#39;)" class="flex-1 min-w-0 flex items-center justify-between text-left gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-[#FE6A34] shrink-0" aria-hidden="true">lunch_dining</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Lunch</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-[#C1CAAF] truncate">3 items · Rice, Chicken Curry, Curd</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums shrink-0">648 kcal</span>
+            </button>
+            <button type="button" aria-label="Add to Lunch" class="min-w-[40px] min-h-[40px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+          <div id="ce-lunch" hidden class="px-gutter-md pb-gutter-md pt-gutter-xs border-t-2 border-black flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-body text-body-md"><span>Sona Masoori Rice · 220 g</span><span class="font-mono text-mono-sm tabular-nums">286 kcal</span></div>
+            <div class="flex justify-between font-body text-body-md"><span>Chicken Curry · 180 g</span><span class="font-mono text-mono-sm tabular-nums">272 kcal</span></div>
+            <div class="flex justify-between font-body text-body-md"><span>Fresh Curd · 150 g</span><span class="font-mono text-mono-sm tabular-nums">90 kcal</span></div>
+          </div>
+        </article>
+
+        <!-- Dinner -->
+        <article class="bg-[#24211B] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000]">
+          <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <button type="button" onclick="toggleMeal(&#39;ce-dinner&#39;)" class="flex-1 min-w-0 flex items-center justify-between text-left gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-[#DACFFF] shrink-0" aria-hidden="true">dinner_dining</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Dinner</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-[#C1CAAF] truncate">2 items · Chapati, Moong Dal</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums shrink-0">360 kcal</span>
+            </button>
+            <button type="button" aria-label="Add to Dinner" class="min-w-[40px] min-h-[40px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+          <div id="ce-dinner" hidden class="px-gutter-md pb-gutter-md pt-gutter-xs border-t-2 border-black flex flex-col gap-gutter-xs">
+            <div class="flex justify-between font-body text-body-md"><span>Whole Wheat Chapati · 90 g</span><span class="font-mono text-mono-sm tabular-nums">265 kcal</span></div>
+            <div class="flex justify-between font-body text-body-md"><span>Moong Dal Tadka · 100 g</span><span class="font-mono text-mono-sm tabular-nums">95 kcal</span></div>
+          </div>
+        </article>
+
+        <!-- Snacks -->
+        <article class="bg-[#1D1B16] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-[20px] text-[#C1CAAF] shrink-0" aria-hidden="true">cookie</span>
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Snacks</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-[#C1CAAF]">Nothing logged yet</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#C1CAAF] tabular-nums">0 kcal</span>
+            <button type="button" aria-label="Add to Snacks" class="min-w-[40px] min-h-[40px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Persistent Android Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-[390px] mx-auto bg-[#1D1B16] border-t-2 border-black px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="#daily" aria-current="page" class="min-h-[52px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex flex-col items-center justify-center gap-gutter-xs font-bold">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">today</span>
+        <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm">Daily</span>
+      </a>
+      <a href="#weekly" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Weekly</span>
+      </a>
+      <a href="#weight" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">monitor_weight</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Weight</span>
+      </a>
+      <a href="#library" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Library</span>
+      </a>
+      <a href="#profile" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    var ceWater = 1750;
+    function addCeWater(ml) {
+      ceWater += ml;
+      document.getElementById('ce-water-val').textContent = ceWater.toLocaleString() + ' / 2,500 ml';
+    }
+    function toggleMeal(id) {
+      var el = document.getElementById(id);
+      el.hidden = !el.hidden;
+    }
+  </script>
+
+
+</body></html>

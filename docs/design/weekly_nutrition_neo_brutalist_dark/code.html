@@ -1,0 +1,357 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Nutrition — Neo-Brutalist Dark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-[#141310] text-[#F4EFE6] flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-20 bg-[#141310] border-b-2 border-black px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="Previous week" class="w-[40px] h-[40px] bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+        </button>
+        <div class="flex flex-col">
+          <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Weekly Nutrition</span>
+          <h1 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6] tabular-nums">Dec 28 – Jan 3</h1>
+        </div>
+        <button type="button" aria-label="Next week" class="w-[40px] h-[40px] bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+      <span class="font-mono font-bold text-mono-sm px-gutter-sm py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm tabular-nums">6/7 logged</span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Week at a Glance Banner -->
+      <section aria-label="Week at a glance" class="bg-[#FFE264] text-[#15130E] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col">
+          <span class="font-label font-bold text-label-sm">Weekly average</span>
+          <span class="font-display font-bold text-display-lg-mobile tabular-nums">2,145 kcal</span>
+          <span class="font-label font-bold text-label-sm">5 / 6 logged days on target</span>
+        </div>
+        <div class="px-gutter-sm py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm flex flex-col items-end">
+          <span class="font-label text-label-sm text-[#C1CAAF]">vs last wk</span>
+          <span class="font-mono font-bold text-mono-md tabular-nums">−65 kcal</span>
+        </div>
+      </section>
+
+      <!-- Target Consistency Card -->
+      <section aria-label="Target consistency" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Target consistency</h2>
+          <span class="font-mono font-bold text-mono-sm text-[#9EEB25] tabular-nums">5 / 6 days hit</span>
+        </div>
+
+        <div id="day-strip" class="grid grid-cols-7 gap-gutter-xs text-center">
+          <button type="button" onclick="pickStripDay(&#39;mon&#39;)" data-day="mon" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span class="font-label font-bold text-label-sm">M</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;tue&#39;)" data-day="tue" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#FE6A34] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span></span>
+            <span class="font-label font-bold text-label-sm">T</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;wed&#39;)" data-day="wed" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span class="font-label font-bold text-label-sm">W</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;thu&#39;)" data-day="thu" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#181611] text-[#C1CAAF] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center font-mono text-mono-sm">—</span>
+            <span class="font-label text-label-sm text-[#C1CAAF]">T</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;fri&#39;)" data-day="fri" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span class="font-title font-bold text-label-sm text-[#9EEB25]">F</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;sat&#39;)" data-day="sat" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span class="font-label font-bold text-label-sm">S</span>
+          </button>
+          <button type="button" onclick="pickStripDay(&#39;sun&#39;)" data-day="sun" class="flex flex-col items-center gap-1">
+            <span class="w-8 h-8 rounded bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] inline-flex items-center justify-center"><span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span></span>
+            <span class="font-label font-bold text-label-sm">S</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Single Rich Day Spotlight Card -->
+      <section aria-label="Selected day spotlight" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span id="strip-day-label" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Fri · Jan 1</span>
+            <span id="strip-day-kcal" class="font-display font-bold text-display-lg-mobile text-[#F4EFE6] tabular-nums">2,140 kcal</span>
+          </div>
+          <span id="strip-day-status" class="font-label font-bold text-label-sm px-gutter-sm py-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] rounded-sm">
+            On target
+          </span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t-2 border-black">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Protein</span>
+              <span id="strip-pro" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">140 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="strip-bar-pro" class="h-full bg-[#9EEB25]" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Carbs</span>
+              <span id="strip-carb" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">221 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="strip-bar-carb" class="h-full bg-[#FFE264]" style="width: 88%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Fat</span>
+              <span id="strip-fat" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">64 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="strip-bar-fat" class="h-full bg-[#DACFFF]" style="width: 91%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Calorie Target & Protein Target Cards -->
+      <section aria-label="Weekly target consistency" class="grid grid-cols-2 gap-gutter-sm">
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-[#9EEB25]">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">local_fire_department</span>
+            <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Calorie target</span>
+          </div>
+          <span class="font-headline font-bold text-headline-md text-[#F4EFE6] tabular-nums">5 / 6 days</span>
+          <span class="font-label text-label-sm text-[#C1CAAF]">2,200 kcal goal</span>
+        </div>
+
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs text-[#FE6A34]">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">egg_alt</span>
+            <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Protein target</span>
+          </div>
+          <span class="font-headline font-bold text-headline-md text-[#F4EFE6] tabular-nums">4 / 6 days</span>
+          <span class="font-label text-label-sm text-[#C1CAAF]">140 g / day goal</span>
+        </div>
+      </section>
+
+      <!-- Weekly Averages Strip -->
+      <section aria-label="Weekly averages" class="bg-[#1D1B16] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] grid grid-cols-4 gap-gutter-xs">
+        <div class="flex flex-col"><span class="font-label text-label-sm text-[#C1CAAF]">Avg Pro</span><span class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">136 g</span></div>
+        <div class="flex flex-col"><span class="font-label text-label-sm text-[#C1CAAF]">Avg Carb</span><span class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">224 g</span></div>
+        <div class="flex flex-col"><span class="font-label text-label-sm text-[#C1CAAF]">Avg Fat</span><span class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">63 g</span></div>
+        <div class="flex flex-col"><span class="font-label text-label-sm text-[#C1CAAF]">Avg Fiber</span><span class="font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">29 g</span></div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-[390px] mx-auto bg-[#1D1B16] border-t-2 border-black px-gutter-xs py-gutter-xs grid grid-cols-5 gap-gutter-xs">
+      <a href="#daily" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs"><span class="material-symbols-outlined text-[20px]">today</span><span class="font-label text-label-sm">Daily</span></a>
+      <a href="#weekly" aria-current="page" class="min-h-[52px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex flex-col items-center justify-center gap-gutter-xs font-bold"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">bar_chart</span><span class="font-label font-bold text-label-sm">Weekly</span></a>
+      <a href="#weight" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs"><span class="material-symbols-outlined text-[20px]">monitor_weight</span><span class="font-label text-label-sm">Weight</span></a>
+      <a href="#library" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs"><span class="material-symbols-outlined text-[20px]">menu_book</span><span class="font-label text-label-sm">Library</span></a>
+      <a href="#profile" class="min-h-[52px] text-[#C1CAAF] rounded flex flex-col items-center justify-center gap-gutter-xs"><span class="material-symbols-outlined text-[20px]">person</span><span class="font-label text-label-sm">Profile</span></a>
+    </nav>
+
+  </div>
+
+  <script>
+    const stripData = {
+      mon: { label: 'Mon · Dec 28', kcal: '2,180 kcal', status: 'On target', pro: '142 g', carb: '228 g', fat: '62 g', bp: 100, bc: 91, bf: 88 },
+      tue: { label: 'Tue · Dec 29', kcal: '2,290 kcal', status: '+90 kcal', pro: '145 g', carb: '240 g', fat: '68 g', bp: 100, bc: 96, bf: 97 },
+      wed: { label: 'Wed · Dec 30', kcal: '2,050 kcal', status: 'On target', pro: '132 g', carb: '210 g', fat: '59 g', bp: 94, bc: 84, bf: 84 },
+      thu: { label: 'Thu · Dec 31', kcal: 'No food logged', status: 'Unlogged', pro: '—', carb: '—', fat: '—', bp: 0, bc: 0, bf: 0 },
+      fri: { label: 'Fri · Jan 1', kcal: '2,140 kcal', status: 'On target', pro: '140 g', carb: '221 g', fat: '64 g', bp: 100, bc: 88, bf: 91 },
+      sat: { label: 'Sat · Jan 2', kcal: '2,210 kcal', status: 'On target', pro: '138 g', carb: '230 g', fat: '65 g', bp: 98, bc: 92, bf: 93 },
+      sun: { label: 'Sun · Jan 3', kcal: '2,000 kcal', status: 'On target', pro: '120 g', carb: '215 g', fat: '60 g', bp: 86, bc: 86, bf: 86 }
+    };
+    function pickStripDay(key) {
+      const d = stripData[key];
+      document.getElementById('strip-day-label').textContent = d.label;
+      document.getElementById('strip-day-kcal').textContent = d.kcal;
+      document.getElementById('strip-day-status').textContent = d.status;
+      document.getElementById('strip-pro').textContent = d.pro;
+      document.getElementById('strip-carb').textContent = d.carb;
+      document.getElementById('strip-fat').textContent = d.fat;
+      document.getElementById('strip-bar-pro').style.width = d.bp + '%';
+      document.getElementById('strip-bar-carb').style.width = d.bc + '%';
+      document.getElementById('strip-bar-fat').style.width = d.bf + '%';
+    }
+  </script>
+
+
+</body></html>

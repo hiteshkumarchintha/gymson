@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Logging — Neo-Brutalist Dark</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-[#141310] text-[#F4EFE6] flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-[#141310] border-b-2 border-black px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to Daily Nutrition" class="w-[40px] h-[40px] bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Quick log</span>
+          <h1 data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Add to Lunch</h1>
+        </div>
+      </div>
+
+      <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm px-gutter-sm py-gutter-xs bg-[#FFE264] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm tabular-nums">
+        Grams (g)
+      </span>
+    </header>
+
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Search Bar + Quick Recent Chips -->
+      <section aria-label="Find food" class="flex flex-col gap-gutter-sm">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[20px] absolute left-3 text-[#C1CAAF]" aria-hidden="true">search</span>
+          <input id="quick-search" type="search" placeholder="Search rice, idli, dal, curd..." oninput="filterQuickFoods()" aria-label="Search foods" class="min-h-[48px] w-full pl-10 pr-gutter-md bg-[#24211B] border-2 border-black rounded shadow-[4px_4px_0px_#000000] font-body text-body-md text-[#F4EFE6] placeholder:text-[#8B947B]">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Recent &amp; staples</span>
+          <div id="food-chips" class="flex flex-wrap gap-gutter-xs">
+            <button type="button" onclick="selectQuickFood(&#39;rice&#39;)" data-food="rice" class="min-h-[40px] px-gutter-md py-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm inline-flex items-center gap-gutter-xs">
+              <span>Sona Masoori Rice</span>
+              <span class="material-symbols-outlined text-[16px]" aria-label="Verified">verified</span>
+            </button>
+            <button type="button" onclick="selectQuickFood(&#39;idli&#39;)" data-food="idli" class="min-h-[40px] px-gutter-md py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm inline-flex items-center gap-gutter-xs">
+              <span>Steamed Idli</span>
+              <span class="material-symbols-outlined text-[16px] text-[#9EEB25]" aria-label="Verified">verified</span>
+            </button>
+            <button type="button" onclick="selectQuickFood(&#39;dal&#39;)" data-food="dal" class="min-h-[40px] px-gutter-md py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm inline-flex items-center gap-gutter-xs">
+              <span>Moong Dal Tadka</span>
+              <span class="material-symbols-outlined text-[16px] text-[#C1CAAF]" aria-label="Custom">edit_note</span>
+            </button>
+            <button type="button" onclick="selectQuickFood(&#39;curd&#39;)" data-food="curd" class="min-h-[40px] px-gutter-md py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm inline-flex items-center gap-gutter-xs">
+              <span>Homemade Curd</span>
+              <span class="material-symbols-outlined text-[16px] text-[#9EEB25]" aria-label="Verified">verified</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Food Card: Prep + Big Portion Chips -->
+      <section aria-label="Selected food and portion" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs">
+              <h2 id="active-food-name" data-design-text-token="headline-md" class="font-headline font-bold text-headline-md text-[#F4EFE6]">Sona Masoori Rice</h2>
+              <span id="active-food-badge-icon" class="material-symbols-outlined text-[18px] text-[#9EEB25]" aria-label="Verified record">verified</span>
+            </div>
+            <span id="active-food-meta" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-[#C1CAAF] tabular-nums">Verified · 130 kcal / 100 g</span>
+          </div>
+        </div>
+
+        <!-- Raw vs Cooked Toggle -->
+        <div class="grid grid-cols-2 gap-gutter-sm" role="group" aria-label="Preparation state">
+          <button type="button" id="btn-cooked" onclick="setQuickPrep(&#39;cooked&#39;)" aria-pressed="true" class="min-h-[44px] px-gutter-md bg-[#FFE264] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">skillet</span>
+            <span>Cooked</span>
+          </button>
+          <button type="button" id="btn-raw" onclick="setQuickPrep(&#39;raw&#39;)" aria-pressed="false" class="min-h-[44px] px-gutter-md bg-[#181611] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-lg flex items-center justify-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grain</span>
+            <span>Raw / Dry</span>
+          </button>
+        </div>
+
+        <!-- Tap-Friendly Portion Presets -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Tap a portion</span>
+          <div class="grid grid-cols-4 gap-gutter-xs">
+            <button type="button" onclick="setQuickGrams(75)" class="portion-btn min-h-[48px] bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">75 g</button>
+            <button type="button" onclick="setQuickGrams(150)" class="portion-btn min-h-[48px] bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">150 g</button>
+            <button type="button" onclick="setQuickGrams(220)" class="portion-btn min-h-[48px] bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-mono font-bold text-mono-sm tabular-nums">220 g</button>
+            <button type="button" onclick="setQuickGrams(300.5)" class="portion-btn min-h-[48px] bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">300.5 g</button>
+          </div>
+        </div>
+
+        <!-- Custom Exact Grams Input -->
+        <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+          <label for="quick-grams" data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF] shrink-0">Exact grams</label>
+          <input id="quick-grams" type="number" step="0.5" value="220" oninput="updateQuickPreview()" class="min-h-[44px] min-w-0 flex-1 px-gutter-md bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums text-right">
+          <span class="font-mono font-bold text-mono-md text-[#C1CAAF]">g</span>
+        </div>
+      </section>
+
+      <!-- Meal Addition Card with Live Macro Progress Bars -->
+      <section aria-label="Meal addition summary" class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Your meal addition</span>
+            <span id="quick-kcal" data-design-text-token="display-lg-mobile" class="font-display font-bold text-display-lg-mobile text-[#F4EFE6] tabular-nums">286 kcal</span>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">restaurant</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t-2 border-black">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Protein</span>
+              <span id="quick-pro" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">5.8 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="bar-pro" class="h-full bg-[#FE6A34]" style="width: 18%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Carbs</span>
+              <span id="quick-carb" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">62.0 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="bar-carb" class="h-full bg-[#FFE264]" style="width: 48%;"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-1">
+              <span class="font-label font-semibold text-label-sm text-[#C1CAAF]">Fat</span>
+              <span id="quick-fat" class="font-mono font-bold text-mono-sm text-[#F4EFE6] tabular-nums">0.6 g</span>
+            </div>
+            <div class="h-[8px] w-full bg-[#141310] border border-black rounded-full overflow-hidden">
+              <div id="bar-fat" class="h-full bg-[#DACFFF]" style="width: 6%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between font-mono text-mono-sm text-[#C1CAAF] pt-gutter-xs border-t-2 border-black">
+          <span>Sugar: <strong id="quick-sugar" class="text-[#F4EFE6] tabular-nums">Unknown</strong></span>
+          <span>Added sugar: <strong class="text-[#F4EFE6]">—</strong></span>
+        </div>
+      </section>
+
+      <div id="quick-toast" hidden class="p-gutter-sm bg-[#FFE264] text-[#15130E] border-2 border-black shadow-[4px_4px_0px_#000000] rounded font-label font-bold text-label-sm text-center">
+        Saved to Lunch!
+      </div>
+
+    </main>
+
+    <!-- Sticky Save Bar -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-[#141310] border-t-2 border-black px-page-margin py-gutter-md z-30">
+      <button type="button" onclick="saveQuickFood()" class="min-h-[48px] w-full px-gutter-lg bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[5px_5px_0px_#000000] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none font-label font-bold text-label-lg inline-flex items-center justify-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">check</span>
+        <span id="quick-save-label">Save 220 g to Lunch</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script>
+    const foods = {
+      rice: {
+        name: 'Sona Masoori Rice',
+        verified: true,
+        cooked: { kcal: 130, pro: 2.64, carb: 28.2, fat: 0.27, sugar: null },
+        raw: { kcal: 356, pro: 7.1, carb: 78.2, fat: 0.7, sugar: null }
+      },
+      idli: {
+        name: 'Steamed Idli',
+        verified: true,
+        cooked: { kcal: 146, pro: 4.1, carb: 30.2, fat: 0.5, sugar: 0.6 },
+        raw: { kcal: 146, pro: 4.1, carb: 30.2, fat: 0.5, sugar: 0.6 }
+      },
+      dal: {
+        name: 'Moong Dal Tadka',
+        verified: false,
+        cooked: { kcal: 112, pro: 6.4, carb: 14.8, fat: 2.9, sugar: null },
+        raw: { kcal: 347, pro: 24.0, carb: 60.0, fat: 1.2, sugar: null }
+      },
+      curd: {
+        name: 'Homemade Curd',
+        verified: true,
+        cooked: { kcal: 61, pro: 3.5, carb: 4.7, fat: 3.3, sugar: 4.7 },
+        raw: { kcal: 61, pro: 3.5, carb: 4.7, fat: 3.3, sugar: 4.7 }
+      }
+    };
+    let currentKey = 'rice';
+    let currentPrep = 'cooked';
+
+    function selectQuickFood(key) {
+      currentKey = key;
+      document.querySelectorAll('#food-chips button').forEach(btn => {
+        const active = btn.dataset.food === key;
+        btn.className = active
+          ? 'min-h-[40px] px-gutter-md py-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm inline-flex items-center gap-gutter-xs'
+          : 'min-h-[40px] px-gutter-md py-gutter-xs bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-full shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm inline-flex items-center gap-gutter-xs';
+      });
+      updateQuickPreview();
+    }
+
+    function setQuickPrep(prep) {
+      currentPrep = prep;
+      const cookedBtn = document.getElementById('btn-cooked');
+      const rawBtn = document.getElementById('btn-raw');
+      const activeCls = 'min-h-[44px] px-gutter-md bg-[#FFE264] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-lg flex items-center justify-center gap-gutter-xs';
+      const idleCls = 'min-h-[44px] px-gutter-md bg-[#181611] text-[#F4EFE6] border-2 border-black rounded shadow-[3px_3px_0px_#000000] font-label font-bold text-label-lg flex items-center justify-center gap-gutter-xs';
+      cookedBtn.className = prep === 'cooked' ? activeCls : idleCls;
+      rawBtn.className = prep === 'raw' ? activeCls : idleCls;
+      cookedBtn.setAttribute('aria-pressed', prep === 'cooked');
+      rawBtn.setAttribute('aria-pressed', prep === 'raw');
+      updateQuickPreview();
+    }
+
+    function setQuickGrams(val) {
+      document.getElementById('quick-grams').value = val;
+      updateQuickPreview();
+    }
+
+    function updateQuickPreview() {
+      const f = foods[currentKey];
+      const base = f[currentPrep];
+      const g = Math.max(0, parseFloat(document.getElementById('quick-grams').value) || 0);
+      const factor = g / 100;
+
+      document.getElementById('active-food-name').textContent = f.name;
+      document.getElementById('active-food-badge-icon').textContent = f.verified ? 'verified' : 'edit_note';
+      document.getElementById('active-food-meta').textContent = (f.verified ? 'Verified' : 'Custom') + ' · ' + base.kcal + ' kcal / 100 g';
+
+      const pro = base.pro * factor;
+      const carb = base.carb * factor;
+      const fat = base.fat * factor;
+
+      document.getElementById('quick-kcal').textContent = Math.round(base.kcal * factor) + ' kcal';
+      document.getElementById('quick-pro').textContent = pro.toFixed(1) + ' g';
+      document.getElementById('quick-carb').textContent = carb.toFixed(1) + ' g';
+      document.getElementById('quick-fat').textContent = fat.toFixed(1) + ' g';
+      document.getElementById('quick-sugar').textContent = base.sugar === null ? 'Unknown' : (base.sugar * factor).toFixed(1) + ' g';
+      document.getElementById('bar-pro').style.width = Math.min(100, Math.round((pro / 60) * 100)) + '%';
+      document.getElementById('bar-carb').style.width = Math.min(100, Math.round((carb / 150) * 100)) + '%';
+      document.getElementById('bar-fat').style.width = Math.min(100, Math.round((fat / 40) * 100)) + '%';
+      document.getElementById('quick-save-label').textContent = 'Save ' + g + ' g to Lunch';
+    }
+
+    function filterQuickFoods() {
+      const q = document.getElementById('quick-search').value.toLowerCase();
+      document.querySelectorAll('#food-chips button').forEach(btn => {
+        btn.hidden = !btn.textContent.toLowerCase().includes(q);
+      });
+    }
+
+    function saveQuickFood() {
+      const toast = document.getElementById('quick-toast');
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 2200);
+    }
+  </script>
+
+
+</body></html>

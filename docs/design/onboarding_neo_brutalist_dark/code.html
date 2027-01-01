@@ -1,0 +1,518 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding — Neo-Brutalist Dark — Neo-Brutalist Nutrition Tracker</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-lime': '#9EEB25',
+        'accent-orange': '#FE6A34',
+        'accent-lavender': '#DACFFF',
+        'accent-blue': '#C0E8FF',
+        'accent-yellow': '#FFE264',
+        'light-primary': '#426900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9EEB25',
+        'light-on-primary-container': '#416700',
+        'light-secondary': '#AB3500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE6A34',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#625595',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DACFFF',
+        'light-on-tertiary-container': '#605393',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF8EF',
+        'light-surface-dim': '#DFD9D0',
+        'light-surface-bright': '#FFF8EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3E9',
+        'light-surface-container': '#F3EDE3',
+        'light-surface-container-high': '#EEE7DE',
+        'light-surface-container-highest': '#E8E2D8',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#DDE6CA',
+        'light-on-surface-variant': '#414A35',
+        'light-outline': '#1D1B16',
+        'light-outline-variant': '#727A63',
+        'light-inverse-surface': '#33302A',
+        'light-inverse-on-surface': '#F6F0E6',
+        'light-inverse-primary': '#90DB08',
+        'light-shadow': '#1D1B16',
+        'light-scrim': '#000000',
+        'light-sky': '#006686',
+        'light-on-sky': '#FFFFFF',
+        'light-sky-container': '#C0E8FF',
+        'light-on-sky-container': '#001E2B',
+        'light-sun': '#6F5D00',
+        'light-on-sun': '#FFFFFF',
+        'light-sun-container': '#FFE264',
+        'light-on-sun-container': '#221B00',
+        'dark-primary': '#D7FFA1',
+        'dark-on-primary': '#203600',
+        'dark-primary-container': '#9EEB25',
+        'dark-on-primary-container': '#416700',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1900',
+        'dark-secondary-container': '#B83900',
+        'dark-on-secondary-container': '#FFDDD2',
+        'dark-tertiary': '#F6EFFF',
+        'dark-on-tertiary': '#332664',
+        'dark-tertiary-container': '#DACFFF',
+        'dark-on-tertiary-container': '#605393',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E8E2D8',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3C3932',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#221F19',
+        'dark-surface-container-high': '#2C2A23',
+        'dark-surface-container-highest': '#37352E',
+        'dark-on-surface': '#E8E2D8',
+        'dark-surface-variant': '#414A35',
+        'dark-on-surface-variant': '#C1CAAF',
+        'dark-outline': '#E8E2D8',
+        'dark-outline-variant': '#8B947B',
+        'dark-inverse-surface': '#E8E2D8',
+        'dark-inverse-on-surface': '#33302A',
+        'dark-inverse-primary': '#426900',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+        'dark-sky': '#6FD2FF',
+        'dark-on-sky': '#003547',
+        'dark-sky-container': '#004D66',
+        'dark-on-sky-container': '#C0E8FF',
+        'dark-sun': '#E1C64B',
+        'dark-on-sun': '#3A3000',
+        'dark-sun-container': '#534600',
+        'dark-on-sun-container': '#FFE264',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'press-snap': '100ms',
+        'sheet-enter': '220ms',
+        'sheet-exit': '160ms',
+      },
+      transitionDelay: {
+        'press-snap': '0ms',
+        'sheet-enter': '0ms',
+        'sheet-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'press-snap': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'sheet-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-[#141310] text-[#F4EFE6] font-body antialiased">
+
+  <div class="min-h-[884px] max-w-[390px] mx-auto bg-[#141310] text-[#F4EFE6] flex flex-col justify-between pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Guided Wizard Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md border-b-2 border-black flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm px-gutter-sm py-gutter-xs bg-[#FFE264] text-[#15130E] border-2 border-black shadow-[3px_3px_0px_#000000] rounded-sm inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">smartphone</span>
+          On-device only
+        </span>
+        <span id="wizard-step-label" data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#C1CAAF] tabular-nums">
+          Step 1 of 3
+        </span>
+      </div>
+
+      <!-- Segmented 3-Pill Stepper -->
+      <nav aria-label="Onboarding steps" class="grid grid-cols-3 gap-gutter-xs">
+        <button type="button" onclick="goStep(1)" id="pill-1" class="min-h-[40px] px-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-sm shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm text-center">
+          1. Body
+        </button>
+        <button type="button" onclick="goStep(2)" id="pill-2" class="min-h-[40px] px-gutter-xs bg-[#24211B] text-[#C1CAAF] border-2 border-black rounded-sm shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm text-center">
+          2. Routine
+        </button>
+        <button type="button" onclick="goStep(3)" id="pill-3" class="min-h-[40px] px-gutter-xs bg-[#24211B] text-[#C1CAAF] border-2 border-black rounded-sm shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm text-center">
+          3. Targets
+        </button>
+      </nav>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 id="wizard-title" data-design-text-token="headline-lg" class="font-headline font-bold text-headline-lg text-[#F4EFE6] text-balance">
+          Your body baseline
+        </h1>
+        <p id="wizard-sub" data-design-text-token="body-md" class="font-body text-body-md text-[#C1CAAF] text-pretty">
+          No login or account needed. These numbers stay on your phone to estimate your daily energy needs.
+        </p>
+      </div>
+    </header>
+
+    <!-- Wizard Step Panels -->
+    <main class="px-page-margin pt-gutter-lg flex-1 flex flex-col gap-gutter-md">
+
+      <!-- STEP 1: Body & Weight Goal -->
+      <section id="step-1" aria-label="Body measurements" class="flex flex-col gap-gutter-md">
+
+        <!-- Sex Selector Cards -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Biological sex (for BMR formula)</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" onclick="selectSex(this, &#39;M&#39;)" class="sex-btn min-h-[56px] px-gutter-md py-gutter-sm bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000] flex items-center gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">male</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label font-bold text-label-lg">Male</span>
+                <span data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm tabular-nums">+5 kcal</span>
+              </div>
+            </button>
+            <button type="button" onclick="selectSex(this, &#39;F&#39;)" class="sex-btn min-h-[56px] px-gutter-md py-gutter-sm bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000] flex items-center gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[22px] shrink-0" aria-hidden="true">female</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-lg" class="font-label font-bold text-label-lg">Female</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-[#C1CAAF] tabular-nums">-161 kcal</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Age & Height Card -->
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Age (years)</span>
+            <input id="w-age" type="number" value="28" oninput="recalcWizard()" class="min-w-0 w-full min-h-[48px] px-gutter-md bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Height (cm)</span>
+            <input id="w-height" type="number" value="175" oninput="recalcWizard()" class="min-w-0 w-full min-h-[48px] px-gutter-md bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+        </div>
+
+        <!-- Weight Goal Card with Live Delta -->
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Weight target</span>
+            <span id="w-delta-badge" data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm px-gutter-sm py-gutter-xs bg-[#FE6A34] text-[#15130E] border-2 border-black shadow-[2px_2px_0px_#000000] rounded-sm tabular-nums">
+              -4.4 kg goal
+            </span>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs min-w-0">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Current (kg)</span>
+              <input id="w-weight" type="number" step="0.1" value="76.4" oninput="recalcWizard()" class="min-w-0 w-full min-h-[48px] px-gutter-md bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs min-w-0">
+              <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Target (kg)</span>
+              <input id="w-target-weight" type="number" step="0.1" value="72.0" oninput="recalcWizard()" class="min-w-0 w-full min-h-[48px] px-gutter-md bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+            </label>
+          </div>
+        </div>
+
+        <!-- Privacy Assurance -->
+        <div class="bg-[#C0E8FF] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-[#15130E] shrink-0" aria-hidden="true">lock</span>
+          <p data-design-text-token="label-sm" class="font-label font-bold text-label-sm text-[#15130E]">
+            Private by default: all logs, weights, and targets stay offline on this device.
+          </p>
+        </div>
+      </section>
+
+      <!-- STEP 2: Activity & Objective -->
+      <section id="step-2" hidden aria-label="Activity and objective" class="flex flex-col gap-gutter-md">
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-md shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-sm">
+          <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Weekly activity</span>
+          <button type="button" onclick="selectActivity(this, 1.2)" class="act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left">
+            <span class="font-label font-bold text-label-lg text-[#F4EFE6]">Sedentary</span>
+            <span class="font-label text-label-sm text-[#C1CAAF]">Desk job</span>
+          </button>
+          <button type="button" onclick="selectActivity(this, 1.375)" class="act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left">
+            <span class="font-label font-bold text-label-lg text-[#F4EFE6]">Lightly active</span>
+            <span class="font-label text-label-sm text-[#C1CAAF]">1–3 workouts / wk</span>
+          </button>
+          <button type="button" onclick="selectActivity(this, 1.55)" class="act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left">
+            <span class="font-label font-bold text-label-lg">Moderately active</span>
+            <span class="font-label font-bold text-label-sm">3–5 sessions / wk</span>
+          </button>
+          <button type="button" onclick="selectActivity(this, 1.725)" class="act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left">
+            <span class="font-label font-bold text-label-lg text-[#F4EFE6]">Very active</span>
+            <span class="font-label text-label-sm text-[#C1CAAF]">6–7 sessions / wk</span>
+          </button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="title-md" class="font-title font-bold text-title-md text-[#F4EFE6]">Primary objective</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <button type="button" onclick="selectGoal(this, -450)" class="goal-btn bg-[#FE6A34] text-[#15130E] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">trending_down</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title font-bold text-title-md">Weight loss</span>
+                <span data-design-text-token="label-sm" class="goal-sub font-label font-bold text-label-sm">Steady deficit</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="selectGoal(this, 250)" class="goal-btn bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">fitness_center</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title font-bold text-title-md">Muscle gain</span>
+                <span data-design-text-token="label-sm" class="goal-sub font-label text-label-sm text-[#C1CAAF]">Lean surplus</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="selectGoal(this, 0)" class="goal-btn bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">balance</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title font-bold text-title-md">Maintenance</span>
+                <span data-design-text-token="label-sm" class="goal-sub font-label text-label-sm text-[#C1CAAF]">Hold steady</span>
+              </div>
+            </button>
+
+            <button type="button" onclick="selectGoal(this, -150)" class="goal-btn bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">bolt</span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title font-bold text-title-md">Recomp</span>
+                <span data-design-text-token="label-sm" class="goal-sub font-label text-label-sm text-[#C1CAAF]">High protein</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-[#FFE264] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm text-[#15130E]">Live TDEE estimate</span>
+          <span id="w-step2-tdee" data-design-text-token="mono-md" class="font-mono font-bold text-mono-md text-[#15130E] tabular-nums">2,665 kcal</span>
+        </div>
+      </section>
+
+      <!-- STEP 3: Estimated Targets Review -->
+      <section id="step-3" hidden aria-label="Review estimated targets" class="flex flex-col gap-gutter-md">
+        <div class="bg-[#FFE264] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-lg" class="font-label font-bold text-label-lg text-[#15130E]">Your estimated plan</span>
+            <span id="w-hero-kcal" data-design-text-token="headline-md" class="font-headline font-bold text-headline-md text-[#15130E] tabular-nums">2,200 kcal / day</span>
+          </div>
+
+          <!-- Visual Macro Breakdown Graph -->
+          <div class="w-full h-3 bg-[#181611] border-2 border-black rounded-sm overflow-hidden flex" role="img" aria-label="Protein, carbs, and fat calorie breakdown">
+            <div id="w-bar-pro" class="h-full w-[26%] bg-[#FE6A34] border-r-2 border-black"></div>
+            <div id="w-bar-carb" class="h-full w-[47%] bg-[#9EEB25] border-r-2 border-black"></div>
+            <div id="w-bar-fat" class="h-full w-[27%] bg-[#DACFFF]"></div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-xs font-mono font-bold text-mono-sm text-[#15130E] tabular-nums">
+            <span id="w-plan-pro" class="inline-flex items-center gap-gutter-xs">
+              <span class="w-2.5 h-2.5 bg-[#FE6A34] border border-black rounded-sm inline-block" aria-hidden="true"></span>
+              P 140 g
+            </span>
+            <span id="w-plan-carb" class="inline-flex items-center gap-gutter-xs">
+              <span class="w-2.5 h-2.5 bg-[#9EEB25] border border-black rounded-sm inline-block" aria-hidden="true"></span>
+              C 230 g
+            </span>
+            <span id="w-plan-fat" class="inline-flex items-center gap-gutter-xs">
+              <span class="w-2.5 h-2.5 bg-[#DACFFF] border border-black rounded-sm inline-block" aria-hidden="true"></span>
+              F 65 g
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t-2 border-black/25">
+            <span id="w-ree-tdee" data-design-text-token="mono-sm" class="font-mono font-bold text-mono-sm text-[#15130E] tabular-nums">REE 1,720 · TDEE 2,665 kcal</span>
+            <span data-design-text-token="label-sm" class="font-label font-bold text-label-sm px-gutter-xs py-0.5 bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-sm">Estimate only</span>
+          </div>
+        </div>
+
+        <div class="bg-[#24211B] border-2 border-black rounded-md p-gutter-lg shadow-[5px_5px_0px_#000000] grid grid-cols-2 gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Calories (kcal)</span>
+            <input id="w-out-kcal" type="number" value="2200" class="min-w-0 w-full min-h-[44px] px-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Protein (g)</span>
+            <input id="w-out-pro" type="number" value="140" class="min-w-0 w-full min-h-[44px] px-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Carbs (g)</span>
+            <input id="w-out-carb" type="number" value="230" class="min-w-0 w-full min-h-[44px] px-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs min-w-0">
+            <span data-design-text-token="label-sm" class="font-label font-semibold text-label-sm text-[#C1CAAF]">Fat (g)</span>
+            <input id="w-out-fat" type="number" value="65" class="min-w-0 w-full min-h-[44px] px-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[2px_2px_0px_#000000] font-mono font-bold text-mono-md text-[#F4EFE6] tabular-nums">
+          </label>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Wizard Footer Controls -->
+    <footer class="px-page-margin pt-gutter-lg flex items-center gap-gutter-sm">
+      <button id="btn-back" type="button" onclick="stepNav(-1)" hidden class="min-h-[48px] px-gutter-lg bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded shadow-[4px_4px_0px_#000000] font-label font-bold text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        Back
+      </button>
+      <button id="btn-next" type="button" onclick="stepNav(1)" class="min-h-[48px] flex-1 px-gutter-lg bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[5px_5px_0px_#000000] active:translate-x-[2px] active:translate-y-[2px] active:shadow-none transition-transform duration-press-snap ease-press-snap font-label font-bold text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+        <span id="btn-next-label">Continue to routine</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    var curStep = 1, sex = 'M', actMult = 1.55, goalDelta = -450;
+    var stepMeta = {
+      1: { title: 'Your body baseline', sub: 'No login or account needed. These numbers stay on your phone to estimate your daily energy needs.', next: 'Continue to routine' },
+      2: { title: 'Activity & objective', sub: 'Pick your weekly training rhythm and primary nutrition direction.', next: 'Review daily targets' },
+      3: { title: 'Confirm your targets', sub: 'Fine-tune any number below before starting your daily log.', next: 'Start tracking' }
+    };
+
+    function goStep(n) {
+      curStep = n;
+      [1, 2, 3].forEach(function (i) {
+        document.getElementById('step-' + i).hidden = (i !== n);
+        var pill = document.getElementById('pill-' + i);
+        if (i === n) {
+          pill.className = 'min-h-[40px] px-gutter-xs bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-sm shadow-[3px_3px_0px_#000000] font-label font-bold text-label-sm text-center';
+        } else {
+          pill.className = 'min-h-[40px] px-gutter-xs bg-[#24211B] text-[#C1CAAF] border-2 border-black rounded-sm shadow-[3px_3px_0px_#000000] font-label font-semibold text-label-sm text-center';
+        }
+      });
+      document.getElementById('wizard-step-label').textContent = 'Step ' + n + ' of 3';
+      document.getElementById('wizard-title').textContent = stepMeta[n].title;
+      document.getElementById('wizard-sub').textContent = stepMeta[n].sub;
+      document.getElementById('btn-next-label').textContent = stepMeta[n].next;
+      document.getElementById('btn-back').hidden = (n === 1);
+      recalcWizard();
+    }
+
+    function stepNav(delta) {
+      if (curStep + delta >= 1 && curStep + delta <= 3) {
+        goStep(curStep + delta);
+      } else if (curStep + delta > 3) {
+        document.getElementById('btn-next-label').textContent = 'Targets saved locally';
+      }
+    }
+
+    function selectSex(btn, s) {
+      sex = s;
+      document.querySelectorAll('.sex-btn').forEach(function (b) {
+        b.className = 'sex-btn min-h-[56px] px-gutter-md py-gutter-sm bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000] flex items-center gap-gutter-sm text-left';
+      });
+      btn.className = 'sex-btn min-h-[56px] px-gutter-md py-gutter-sm bg-[#9EEB25] text-[#15130E] border-2 border-black rounded-md shadow-[4px_4px_0px_#000000] flex items-center gap-gutter-sm text-left';
+      recalcWizard();
+    }
+
+    function selectActivity(btn, mult) {
+      actMult = mult;
+      document.querySelectorAll('.act-btn').forEach(function (b) {
+        b.className = 'act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#181611] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left';
+      });
+      btn.className = 'act-btn min-h-[48px] px-gutter-md py-gutter-sm bg-[#9EEB25] text-[#15130E] border-2 border-black rounded shadow-[3px_3px_0px_#000000] flex items-center justify-between gap-gutter-sm text-left';
+      recalcWizard();
+    }
+
+    function selectGoal(btn, delta) {
+      goalDelta = delta;
+      document.querySelectorAll('.goal-btn').forEach(function (b) {
+        b.className = 'goal-btn bg-[#24211B] text-[#F4EFE6] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left';
+        var sub = b.querySelector('.goal-sub');
+        if (sub) sub.className = 'goal-sub font-label text-label-sm text-[#C1CAAF]';
+      });
+      btn.className = 'goal-btn bg-[#FE6A34] text-[#15130E] border-2 border-black rounded-md p-gutter-md shadow-[4px_4px_0px_#000000] flex flex-col items-start gap-gutter-sm text-left';
+      var activeSub = btn.querySelector('.goal-sub');
+      if (activeSub) activeSub.className = 'goal-sub font-label font-bold text-label-sm';
+      recalcWizard();
+    }
+
+    function recalcWizard() {
+      var age = parseFloat(document.getElementById('w-age').value) || 28;
+      var h = parseFloat(document.getElementById('w-height').value) || 175;
+      var w = parseFloat(document.getElementById('w-weight').value) || 76.4;
+      var tw = parseFloat(document.getElementById('w-target-weight').value) || 72.0;
+      var diff = (tw - w).toFixed(1);
+      var sign = diff > 0 ? '+' : '';
+      document.getElementById('w-delta-badge').textContent = sign + diff + ' kg goal';
+
+      var ree = Math.round(10 * w + 6.25 * h - 5 * age + (sex === 'M' ? 5 : -161));
+      var tdee = Math.round(ree * actMult);
+      var kcal = Math.max(1200, Math.round((tdee + goalDelta) / 10) * 10);
+      var pro = Math.round(w * 1.8);
+      var fat = Math.round((kcal * 0.27) / 9);
+      var carb = Math.max(50, Math.round((kcal - pro * 4 - fat * 9) / 4));
+
+      var totalMacroKcal = pro * 4 + carb * 4 + fat * 9;
+      var proPct = Math.round((pro * 4 / totalMacroKcal) * 100);
+      var fatPct = Math.round((fat * 9 / totalMacroKcal) * 100);
+      var carbPct = Math.max(10, 100 - proPct - fatPct);
+
+      document.getElementById('w-step2-tdee').textContent = tdee.toLocaleString() + ' kcal';
+      document.getElementById('w-hero-kcal').textContent = kcal.toLocaleString() + ' kcal / day';
+      document.getElementById('w-bar-pro').style.width = proPct + '%';
+      document.getElementById('w-bar-carb').style.width = carbPct + '%';
+      document.getElementById('w-bar-fat').style.width = fatPct + '%';
+      document.getElementById('w-plan-pro').lastChild.textContent = ' P ' + pro + ' g';
+      document.getElementById('w-plan-carb').lastChild.textContent = ' C ' + carb + ' g';
+      document.getElementById('w-plan-fat').lastChild.textContent = ' F ' + fat + ' g';
+      document.getElementById('w-ree-tdee').textContent = 'REE ' + ree.toLocaleString() + ' · TDEE ' + tdee.toLocaleString() + ' kcal';
+      document.getElementById('w-out-kcal').value = kcal;
+      document.getElementById('w-out-pro').value = pro;
+      document.getElementById('w-out-carb').value = carb;
+      document.getElementById('w-out-fat').value = fat;
+    }
+  </script>
+
+
+</body></html>
